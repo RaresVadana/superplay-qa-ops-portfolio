@@ -1,0 +1,17 @@
+event_date,segment,platform,exposure,claims,revenue_usd,claim_rate
+2025-09-27,new_users_control,android,1000,120,42.0,0.12
+2025-09-27,new_users_control,ios,820,98,32.34,0.1195
+2025-09-27,new_users_variant,android,1050,142,49.7,0.1352
+2025-09-27,new_users_variant,ios,870,117,38.61,0.1345
+2025-09-28,new_users_control,android,1000,120,42.0,0.12
+2025-09-28,new_users_control,ios,820,98,32.34,0.1195
+2025-09-28,new_users_variant,android,1050,142,49.7,0.1352
+2025-09-28,new_users_variant,ios,870,117,38.61,0.1345
+2025-09-29,new_users_control,android,1000,120,42.0,0.12
+2025-09-29,new_users_control,ios,820,98,32.34,0.1195
+2025-09-29,new_users_variant,android,1050,142,49.7,0.1352
+2025-09-29,new_users_variant,ios,870,117,38.61,0.1345
+2025-09-30,new_users_control,android,1000,120,42.0,0.12
+2025-09-30,new_users_control,ios,820,98,32.34,0.1195
+2025-09-30,new_users_variant,android,1050,142,49.7,0.1352
+2025-09-30,new_users_variant,ios,870,117,38.61,0.1345

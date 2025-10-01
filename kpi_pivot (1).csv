@@ -1,0 +1,9 @@
+event_date,segment,exposure,claims,revenue_usd,claim_rate
+2025-09-27,new_users_control,1820,218,74.34,0.1198
+2025-09-27,new_users_variant,1920,259,88.31,0.1349
+2025-09-28,new_users_control,1820,218,74.34,0.1198
+2025-09-28,new_users_variant,1920,259,88.31,0.1349
+2025-09-29,new_users_control,1820,218,74.34,0.1198
+2025-09-29,new_users_variant,1920,259,88.31,0.1349
+2025-09-30,new_users_control,1820,218,74.34,0.1198
+2025-09-30,new_users_variant,1920,259,88.31,0.1349

@@ -1,0 +1,53 @@
+{
+  "feature_key": "welcome_bonus",
+  "window": {
+    "start_utc": "2025-09-27T09:00:00Z",
+    "end_utc": "2025-09-30T21:59:59Z"
+  },
+  "targeting": {
+    "segments": [
+      "new_users"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "countries": [
+      "RO",
+      "PL",
+      "HU"
+    ]
+  },
+  "ab_test": {
+    "enabled": true,
+    "allocation": {
+      "control": 0.5,
+      "variant": 0.5
+    },
+    "arms": {
+      "control": {
+        "reward_coins": 5000
+      },
+      "variant": {
+        "reward_coins": 6500
+      }
+    },
+    "success_metric": "d1_conversion_rate",
+    "guardrails": [
+      "crash_rate <= 1.0%",
+      "purchase_decline_rate <= baseline + 2%"
+    ]
+  },
+  "events": {
+    "exposure": "welcome_bonus_shown",
+    "claim": "welcome_bonus_claimed"
+  },
+  "observability": {
+    "log_level": "info",
+    "metric_namespace": "liveops.welcome_bonus"
+  },
+  "rollback": {
+    "disable_on_error": true,
+    "alert_channel": "ops-liveops-alerts"
+  }
+}

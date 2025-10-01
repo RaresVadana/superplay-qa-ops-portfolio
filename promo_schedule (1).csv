@@ -1,0 +1,7 @@
+promo_id,name,start_utc,end_utc,segment,platform,countries,reward_type,reward_value,price_tier,ab_test_group,status
+42001,Welcome Bonus v2,2025-09-27T09:00:00Z,2025-09-30T21:59:59Z,new_users,android,"RO,PL,HU",coins,6500,T1,variant,scheduled
+42002,Welcome Bonus v1,2025-09-27T09:00:00Z,2025-09-30T21:59:59Z,new_users,android,"RO,PL,HU",coins,5000,T1,control,scheduled
+42011,Welcome Bonus v2,2025-09-27T09:00:00Z,2025-09-30T21:59:59Z,new_users,ios,"RO,PL,HU",coins,6500,T1,variant,scheduled
+42012,Welcome Bonus v1,2025-09-27T09:00:00Z,2025-09-30T21:59:59Z,new_users,ios,"RO,PL,HU",coins,5000,T1,control,scheduled
+43001,Weekend Flash Sale,2025-10-04T10:00:00Z,2025-10-05T20:59:59Z,returning_high_value,all,ALL,bundle,1,T3,n/a,draft
+44001,Autumn Festival,2025-10-10T08:00:00Z,2025-10-14T21:00:00Z,ALL,all,ALL,event,1,T2,n/a,draft
